@@ -1,0 +1,9 @@
+# Lower bounds only, so Kaggle keeps its preinstalled GPU build of TensorFlow.
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+jupyter
+pytest

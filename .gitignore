@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# Images are downloaded, never committed
+data/PlantVillage-Dataset/
+# Trained models are large; keep them out of git
+models/*
+!models/.gitkeep
