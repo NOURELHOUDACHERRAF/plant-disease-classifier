@@ -32,3 +32,14 @@ pytest
 
 The split keeps all photos of the same physical leaf together, to avoid data leakage. See
 [notebooks/01_data_exploration.ipynb](notebooks/01_data_exploration.ipynb).
+
+## Training
+
+Full training runs on a free Kaggle GPU: import
+[notebooks/train_kaggle.ipynb](notebooks/train_kaggle.ipynb) into Kaggle and follow its first cell.
+
+To check locally that the code runs (3 classes, ~100 images, 1 epoch, CPU; the score is meaningless):
+
+```powershell
+python src/train.py --data-dir data/PlantVillage-Dataset/raw/color --quick --image-size 64
+```
